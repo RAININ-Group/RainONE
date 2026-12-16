@@ -1,6 +1,6 @@
 RainONE
 ==============================================================================
-Enterprise communications platform developed by RAININ Group.
+modular communications platform developed by RAININ Group for enterprises. service providers, public institutions, and connected mobility ecosystems.
 
 Product Brief
 ===============
@@ -17,6 +17,11 @@ RainONE is being built to support:
 * Communications APIs
 * IoT Communications
 * Connected Mobility
+
+  WHy RainONE ?
+  ===========
+  Organizations often deploy seperat systems for telephony, collaboration, customer engagement and connected devices.
+   RainONE provides a unified runtime and enables these services to operate a common platform , reducing complexity while accelerating innvoation.
   
 Platform Components
 =====================
@@ -39,25 +44,16 @@ Future support for connected vehicle and intelligent transport communications.
 Architecture
 ===================
 The platform follows a modular architecture consisting of:
-
-Core Runtime
-Protocol Layer
-Service Layer
-API Gateway
-Client Applications
+* Core Runtime
+* Protocol Layer
+* Service Layer
+* API Gateway
+* Client Applications
 Architecture documentation will be published progressively.
 
 Current Status
 ============
 RainONE is currently under active development.
-
-Current focus areas include:
-
-Spring Boot communications runtime
-Modular platform architecture
-Developer APIs
-Communications service orchestration
-Documentation
 Documentation and technical specifications will be published in the /docs directory.
 
 Contact
