@@ -2,8 +2,7 @@ RainONE
 ==============================================================================
 Enterprise communications platform developed by RAININ Group.
 
-
-product Brief
+Product Brief
 ===============
 
 RainONE enables organizations to deploy enterprise communications, unified communications, contact centers, and future connected mobility services using a modular, cloud-native architecture.
@@ -26,7 +25,6 @@ Platform Components
 The central communications runtime responsible for service orchestration, business logic, routing, and platform management.
 
 * RainONE UC
-  =========
 Unified communications services including voice, presence, messaging, and collaboration.
 
 * RainONE CC
@@ -50,6 +48,7 @@ Client Applications
 Architecture documentation will be published progressively.
 
 Current Status
+============
 RainONE is currently under active development.
 
 Current focus areas include:
@@ -63,7 +62,7 @@ Documentation and technical specifications will be published in the /docs direct
 
 Contact
 ==========
-2026(c)RAININ Group
+(c)2026.RAININ Group
 
 For partnerships, investment opportunities, or early access enquiries, please contact the RAININ team
 
