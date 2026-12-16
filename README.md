@@ -1,8 +1,15 @@
-# RainOne – Unified Communications Platform
+# RainOne – Modular Communications Platform
 
-RainOne is the flagship platform of **RAININ Group**, combining enterprise PBX, JTAPI-based softphone, and IoT vehicle communications middleware into a unified architecture.  
+RainOne is the flagship platform of **RAININ Group**, combining enterprise communications, intuitive softphone, and IoT vehicle communications middleware into a unified architecture.  
 It is developed by **RAININ Technologies** (product factory) and operated by **Raintel Communications** (service provider).
 
+---
+Components
+RainONE Core
+RainONE Runtime
+RainONE UC
+RainONE CC
+RainONE CP
 ---
 
 ## 🚀 Vision
