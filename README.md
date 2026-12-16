@@ -1,4 +1,5 @@
-RainONE
+*RainONE*
+
 A modular communications platform developed by RAININ Group.
 
 RainONE enables organizations to deploy enterprise communications, unified communications, contact centers, and future connected mobility services using a modular, cloud-native architecture.
