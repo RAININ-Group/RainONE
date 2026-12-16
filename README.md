@@ -12,7 +12,6 @@ A modular communications engineering platform for:
 * PBX Systems
 * IoT Communications
 * Connected Mobility
-* 
 Built by RAININ Group
 
 ---
