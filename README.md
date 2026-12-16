@@ -4,13 +4,6 @@ RainOne is the flagship platform of **RAININ Group**, combining enterprise commu
 It is developed by **RAININ Technologies** (product factory) and operated by **Raintel Communications** (service provider).
 
 ---
-Components
-RainONE Core
-RainONE Runtime
-RainONE UC
-RainONE CC
-RainONE CP
----
 
 ## 🚀 Vision
 RainONE is a cloud-native communications platform for unified communications, contact centers, IoT communications, and connected mobility.
@@ -39,7 +32,7 @@ RainONE is a cloud-native communications platform for unified communications, co
 **Prerequisites**: Java 25, Spring Boot 4, Docker.  
 **Setup**:
 ```bash
-git clone https://github.com/3mman/RainONE.git
+git clone https://github.com/rainin-group/RainONE.git
 cd RainONE
 mvn clean install
 docker-compose up
