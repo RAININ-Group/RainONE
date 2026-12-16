@@ -6,12 +6,12 @@ It is developed by **RAININ Technologies** (product factory) and operated by **R
 ---
 
 ## 🚀 Vision
-To engineer reliable, scalable communications for enterprises and smart mobility — bridging telecom, transport, and IoT.
+RainONE is a cloud-native communications platform for unified communications, contact centers, IoT communications, and connected mobility.
 
 ---
 
 ## 🏗️ Architecture
-- **PBX Core**: Java 17 / Spring Boot implementation of SIP, RTP, JTAPI.
+- **PBX Core**: Java 25 LTS / Spring Boot implementation of SIP, RTP, JTAPI.
 - **Softphone**: JTAPI-based client with modular APIs.
 - **API Gateway**: REST/WebSocket endpoints for integration.
 - **Vehicle Comms Middleware**: DSRC, C-V2X, CAN, ITS-G5 protocol support.
@@ -29,7 +29,7 @@ To engineer reliable, scalable communications for enterprises and smart mobility
 ---
 
 ## ⚙️ Getting Started
-**Prerequisites**: Java 17, Spring Boot 3, Docker.  
+**Prerequisites**: Java 25, Spring Boot 4, Docker.  
 **Setup**:
 ```bash
 git clone https://github.com/3mman/RainONE.git
