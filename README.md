@@ -1,6 +1,6 @@
 RainONE
 ==============================================================================
-modular communications platform developed by RAININ Group for enterprises. service providers, public institutions, and connected mobility ecosystems.
+Modular communications platform developed by RAININ Group for enterprises. service providers, public institutions, and connected mobility ecosystems.
 
 Product Brief
 ===============
@@ -18,10 +18,10 @@ RainONE is being built to support:
 * IoT Communications
 * Connected Mobility
 
-  WHy RainONE ?
-  ===========
-  Organizations often deploy seperat systems for telephony, collaboration, customer engagement and connected devices.
-   RainONE provides a unified runtime and enables these services to operate a common platform , reducing complexity while accelerating innvoation.
+Why RainONE ?
+===========
+Organizations often deploy seperat systems for telephony, collaboration, customer engagement and connected devices.
+RainONE provides a unified runtime and enables these services to operate a common platform , reducing complexity while accelerating innvoation.
   
 Platform Components
 =====================
