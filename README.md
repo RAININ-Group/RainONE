@@ -3,7 +3,6 @@
 RainOne is the flagship platform of **RAININ Group**, combining enterprise communications, intuitive softphone, and IoT vehicle communications middleware into a unified architecture.  
 It is developed by **RAININ Technologies** (product factory) and operated by **Raintel Communications** (service provider).
 
----
 
 ## 🚀 Vision
 RainONE is a cloud-native communications platform for unified communications, contact centers, IoT communications, and connected mobility.
