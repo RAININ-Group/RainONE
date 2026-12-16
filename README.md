@@ -5,7 +5,14 @@ It is developed by **RAININ Technologies** (product factory) and operated by **R
 
 
 ## 🚀 Vision
-RainONE is a cloud-native communications platform for unified communications, contact centers, IoT communications, and connected mobility.
+A modular communications engineering platform for:
+
+Unified Communications
+Contact Centers
+PBX Systems
+IoT Communications
+Connected Mobility
+Built by RAININ Group
 
 ---
 
